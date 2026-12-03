@@ -1,0 +1,13 @@
+{
+  "name": "sudo-gui",
+  "owner": {
+    "name": "arbel-beep"
+  },
+  "plugins": [
+    {
+      "name": "sudo-gui",
+      "source": "./"
+    }
+  ],
+  "description": "Approve Claude Code sudo commands in a GUI dialog"
+}

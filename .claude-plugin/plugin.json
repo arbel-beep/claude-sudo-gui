@@ -1,0 +1,7 @@
+{
+  "name": "sudo-gui",
+  "version": "0.1.0",
+  "description": "Approve Claude's sudo commands in a GUI password dialog instead of a terminal",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
